@@ -1,0 +1,56 @@
+@inject IWebHostEnvironment HostEnvironment
+@{
+    var inlineStyles = System.IO.File.ReadAllText(System.IO.Path.Combine(HostEnvironment.WebRootPath, "css", "site.css"));
+    var inlineScripts = System.IO.File.ReadAllText(System.IO.Path.Combine(HostEnvironment.WebRootPath, "js", "site.js"));
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#071b2f" />
+    <meta name="description" content="@(ViewData["Description"] ?? "Guía móvil de viaje")" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>@ViewData["Title"] · Travel Hub</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/icons/app-icon.svg" />
+    <link rel="apple-touch-icon" href="/icons/app-icon.svg" />
+    <style>@Html.Raw(inlineStyles)</style>
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+            <span class="brand-mark">東</span>
+            <span><strong>@(ViewData["ShortTitle"] ?? "Mi viaje")</strong><small>Travel hub</small></span>
+        </a>
+        <button class="icon-button" id="searchToggle" type="button" aria-label="Buscar en la guía">⌕</button>
+    </header>
+
+    <div class="search-drawer" id="searchDrawer" hidden>
+        <label for="globalSearch">Buscar en toda la guía</label>
+        <div class="search-box">
+            <span>⌕</span>
+            <input id="globalSearch" type="search" inputmode="search" placeholder="Museo, vuelo, ramen, hotel…" autocomplete="off" />
+            <button id="searchClose" type="button" aria-label="Cerrar búsqueda">×</button>
+        </div>
+        <p id="searchStatus">Escribe para filtrar días, lugares y reservas.</p>
+    </div>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="active"><span>⌂</span>Inicio</a>
+        <a href="#itinerario"><span>◫</span>Ruta</a>
+        <a href="#reservas"><span>@(ViewData["ReservationsIcon"] ?? "✈")</span>Reservas</a>
+        <a href="#gastos"><span>€</span>Gastos</a>
+        <a href="#guia"><span>◎</span>Guía</a>
+    </nav>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script>@Html.Raw(inlineScripts)</script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

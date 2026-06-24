@@ -1,0 +1,11 @@
+[
+  {
+    "terms": ["nombre del museo", "nombre alternativo"],
+    "overview": "Breve explicación histórica y por qué merece la pena visitar este lugar.",
+    "highlights": [
+      "Primer detalle concreto en el que fijarse.",
+      "Segundo espacio, obra o elemento que conviene ver.",
+      "Consejo práctico breve para aprovechar la visita."
+    ]
+  }
+]

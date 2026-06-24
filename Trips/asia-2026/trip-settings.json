@@ -1,0 +1,33 @@
+{
+  "id": "asia-2026",
+  "shortTitle": "Asia 2026",
+  "title": "Tu aventura por Asia, en el bolsillo.",
+  "subtitle": "Vietnam · Taiwan · Tokio",
+  "description": "Guía móvil completa del viaje por Vietnam, Taiwan y Tokio.",
+  "dateLabel": "03 — 26 JULIO 2026",
+  "startDate": "2026-07-03T15:45:00+02:00",
+  "endDate": "2026-07-26T08:40:00+02:00",
+  "routeCodes": ["HAN", "TPE", "TYO"],
+  "budget": {
+    "maximum": 3000.00,
+    "committed": 1941.59,
+    "currency": "EUR",
+    "currencySymbol": "€"
+  },
+  "countries": [
+    { "name": "Vietnam", "flag": "🇻🇳", "summary": "12 noches · 5 bases", "dateRange": "04—16" },
+    { "name": "Taiwan", "flag": "🇹🇼", "summary": "4 noches · Taipei", "dateRange": "16—20" },
+    { "name": "Japón", "flag": "🇯🇵", "summary": "5 noches · Shinjuku", "dateRange": "20—25" }
+  ],
+  "sections": {
+    "budget": "2.",
+    "flights": "3.",
+    "hotels": "4.",
+    "transport": "8.",
+    "itinerary": [
+      { "prefix": "5.", "country": "Vietnam" },
+      { "prefix": "6.", "country": "Taiwan" },
+      { "prefix": "7.", "country": "Japón" }
+    ]
+  }
+}

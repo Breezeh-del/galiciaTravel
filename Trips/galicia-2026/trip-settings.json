@@ -1,0 +1,50 @@
+{
+  "id": "galicia-2026",
+  "shortTitle": "Galicia 2026",
+  "title": "Galicia entre cañones, piedra y mar.",
+  "subtitle": "Ribeira Sacra · Santiago · A Coruña",
+  "description": "Guía móvil completa de la ruta por Ribeira Sacra, Santiago y la costa gallega.",
+  "dateLabel": "18 — 23 JULIO 2026",
+  "startDate": "2026-07-18T06:00:00+02:00",
+  "endDate": "2026-07-23T23:59:00+02:00",
+  "routeCodes": [
+    "MAD",
+    "RIBEIRA",
+    "SCQ",
+    "LCG",
+    "LLN"
+  ],
+  "budget": {
+    "maximum": 1500.0,
+    "committed": 768.8,
+    "currency": "EUR",
+    "currencySymbol": "€"
+  },
+  "labels": {
+    "primaryBooking": "Ruta",
+    "primaryBookingIcon": "🚗",
+    "reservationsSummary": "Ruta y hoteles",
+    "hotels": "Hoteles",
+    "transfers": "Pendientes"
+  },
+  "countries": [
+    {
+      "name": "Galicia",
+      "flag": "🌿",
+      "summary": "5 noches · 3 hoteles",
+      "dateRange": "18—23"
+    }
+  ],
+  "sections": {
+    "budget": "2.",
+    "flights": "3.",
+    "hotels": "4.",
+    "transport": "6.",
+    "itinerary": [
+      {
+        "prefix": "5.",
+        "country": "Galicia"
+      }
+    ]
+  }
+}

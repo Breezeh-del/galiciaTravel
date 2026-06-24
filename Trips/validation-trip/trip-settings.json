@@ -1,0 +1,31 @@
+{
+  "id": "mi-viaje-2027",
+  "shortTitle": "Mi viaje 2027",
+  "title": "Mi próxima aventura",
+  "subtitle": "Destino 1 · Destino 2",
+  "description": "Guía móvil completa de mi viaje.",
+  "dateLabel": "01 — 15 MAYO 2027",
+  "startDate": "2027-05-01T09:00:00+02:00",
+  "endDate": "2027-05-15T22:00:00+02:00",
+  "routeCodes": ["AAA", "BBB"],
+  "budget": {
+    "maximum": 2000.00,
+    "committed": 0.00,
+    "currency": "EUR",
+    "currencySymbol": "€"
+  },
+  "countries": [
+    { "name": "Destino 1", "flag": "🌍", "summary": "5 noches · 2 bases", "dateRange": "01—06" },
+    { "name": "Destino 2", "flag": "🌎", "summary": "8 noches · 3 bases", "dateRange": "06—15" }
+  ],
+  "sections": {
+    "budget": "2.",
+    "flights": "3.",
+    "hotels": "4.",
+    "transport": "7.",
+    "itinerary": [
+      { "prefix": "5.", "country": "Destino 1" },
+      { "prefix": "6.", "country": "Destino 2" }
+    ]
+  }
+}

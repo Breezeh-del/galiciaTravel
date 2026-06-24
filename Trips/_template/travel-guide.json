@@ -1,0 +1,50 @@
+{
+  "title": "MI VIAJE - GUÍA COMPLETA",
+  "subtitle": "Destinos, fechas e idea general",
+  "introduction": "Fuente maestra del viaje.",
+  "blocks": [
+    {
+      "type": "table",
+      "headers": ["Bloque", "Fechas", "Noches", "Idea base"],
+      "rows": [["Destino 1", "01-06 mayo", "5", "Ciudades y zonas principales"]]
+    },
+    { "type": "heading", "level": 1, "text": "1. Perfil de viaje" },
+    { "type": "listItem", "text": "Ritmo calmado y optimizado por zonas." },
+    { "type": "heading", "level": 1, "text": "2. Presupuesto" },
+    {
+      "type": "table",
+      "headers": ["Concepto", "Importe", "Estado"],
+      "rows": [["Presupuesto máximo", "2.000 EUR", "Tope"]]
+    },
+    { "type": "heading", "level": 1, "text": "3. Vuelos" },
+    {
+      "type": "table",
+      "headers": ["Fecha", "Trayecto", "Aerolinea / Vuelo", "Hora", "Precio / notas"],
+      "rows": [["01 mayo", "Origen -> Destino", "Compañía AB123", "09:00 -> 12:00", "Reserva y notas"]]
+    },
+    { "type": "heading", "level": 1, "text": "4. Hoteles" },
+    {
+      "type": "table",
+      "headers": ["Ciudad", "Hotel", "Direccion", "Fechas / noches", "Comentario"],
+      "rows": [["Ciudad", "Nombre del hotel", "Dirección", "01-03 mayo / 2 noches", "Zona y motivos"]]
+    },
+    { "type": "heading", "level": 1, "text": "5. Itinerario - Destino 1" },
+    { "type": "heading", "level": 3, "text": "01 mayo - Llegada" },
+    { "type": "paragraph", "text": "Base: Ciudad - Hotel" },
+    { "type": "paragraph", "text": "Transporte / logística: Cómo llegar y qué reservar." },
+    { "type": "paragraph", "text": "Plan principal:" },
+    { "type": "listItem", "text": "Nombre del museo." },
+    { "type": "paragraph", "text": "Opciones / capa alternativa:" },
+    { "type": "listItem", "text": "Barrio alternativo o actividad flexible." },
+    { "type": "paragraph", "text": "Comida / cafes sugeridos:" },
+    { "type": "listItem", "text": "Plato local o café recomendado." },
+    { "type": "heading", "level": 1, "text": "7. Transportes pendientes" },
+    {
+      "type": "table",
+      "headers": ["Fecha", "Trayecto", "Opcion recomendada", "Reservar", "Notas"],
+      "rows": [["01 mayo", "Aeropuerto -> hotel", "Tren", "No", "Comprar al llegar"]]
+    },
+    { "type": "heading", "level": 1, "text": "8. Comidas y sitios guardados" },
+    { "type": "listItem", "text": "Lista libre de comidas, tiendas y experiencias." }
+  ]
+}

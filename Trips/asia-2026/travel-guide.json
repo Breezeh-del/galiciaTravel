@@ -1,0 +1,2238 @@
+{
+  "title": "VIAJE ASIA 2026 - GUIA COMPLETA PARA CODEX",
+  "subtitle": "Vietnam + Taiwan + Tokio | Itinerario, presupuesto, vuelos, hoteles, intereses y datos para plataforma web",
+  "introduction": "Objetivo del documento: servir como fuente maestra para crear una web/plataforma en Codex con todo el viaje siempre a mano. Mantener esta informacion como base y aplicar cambios sobre ella, sin borrar historico salvo indicacion expresa.",
+  "blocks": [
+    {
+      "type": "table",
+      "headers": [
+        "Bloque",
+        "Fechas",
+        "Noches",
+        "Idea base"
+      ],
+      "rows": [
+        [
+          "Vietnam",
+          "04 julio - 16 julio",
+          "12",
+          "Hanoi, Ninh Binh, Hoi An, Hue, Ho Chi Minh"
+        ],
+        [
+          "Taiwan",
+          "16 julio - 20 julio",
+          "4",
+          "Taipei, Jiufen y opcion CPBL All-Star"
+        ],
+        [
+          "Tokio",
+          "20 julio - 25 julio",
+          "5",
+          "Tokio alternativo, Kamakura, arte, streetwear, izakayas"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "1. Perfil de viaje y criterios generales"
+    },
+    {
+      "type": "listItem",
+      "text": "Idioma de uso: espanol."
+    },
+    {
+      "type": "listItem",
+      "text": "Ritmo: calmado, realista, sin cambiar de hotel cada dia, pero con dias llenos de opciones para elegir sobre la marcha."
+    },
+    {
+      "type": "listItem",
+      "text": "Prioridad: caminar mucho y optimizar por zonas para no perder tiempo cruzando ciudades sin sentido."
+    },
+    {
+      "type": "listItem",
+      "text": "Intereses fuertes: fotografia urbana, cafes con personalidad, streetwear, galerias underground, arte oscuro/transgresor, musica local, sitios raros y experiencias que no haria el turista medio."
+    },
+    {
+      "type": "listItem",
+      "text": "Evitar: listas genericas de Top 10, experiencias demasiado turisticas, restaurantes virales sin alma y planes que rompan la logistica."
+    },
+    {
+      "type": "listItem",
+      "text": "Restaurantes: buscar comida buena + ambiente/localizacion/historia. Interesan sitios locales, especializados en un plato, cafes escondidos, izakayas y locales con caracter."
+    },
+    {
+      "type": "listItem",
+      "text": "Transporte: en Vietnam usar Grab para trayectos urbanos y limousine/private transfer para trayectos largos. En Taiwan y Tokio priorizar metro/tren."
+    },
+    {
+      "type": "listItem",
+      "text": "Presupuesto maximo objetivo del viaje: 3.000 EUR."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "2. Presupuesto y gastos registrados"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Concepto",
+        "Importe",
+        "Estado"
+      ],
+      "rows": [
+        [
+          "Vuelos totales",
+          "1.327,51 EUR",
+          "Comprados"
+        ],
+        [
+          "Hoteles Vietnam",
+          "299,08 EUR",
+          "Reservados; Hoi An pagado"
+        ],
+        [
+          "Hoteles Taiwan",
+          "145,00 EUR",
+          "Reservado; pago en alojamiento"
+        ],
+        [
+          "Hotel Tokio - UNPLAN Shinjuku",
+          "170,00 EUR",
+          "Pagado"
+        ],
+        [
+          "Total hoteles",
+          "614,08 EUR",
+          "Mixto"
+        ],
+        [
+          "Total comprometido",
+          "1.941,59 EUR",
+          "Vuelos + hoteles"
+        ],
+        [
+          "Presupuesto maximo",
+          "3.000,00 EUR",
+          "Tope"
+        ],
+        [
+          "Restante teorico",
+          "1.058,41 EUR",
+          "Comidas, transporte, entradas, cafes, compras, imprevistos"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Hotel",
+        "Ciudad",
+        "Importe",
+        "Estado"
+      ],
+      "rows": [
+        [
+          "Classic Street Hotel",
+          "Hanoi",
+          "73,00 EUR",
+          "Pendiente en alojamiento"
+        ],
+        [
+          "Tam Coc Eco Field Nest By ANMS Group",
+          "Ninh Binh",
+          "51,23 EUR",
+          "Pendiente en alojamiento"
+        ],
+        [
+          "The Nam An Villa Hoi An",
+          "Hoi An",
+          "41,75 EUR",
+          "Pagado"
+        ],
+        [
+          "Hue Sweethouse 2 Homestay",
+          "Hue",
+          "47,10 EUR",
+          "Pendiente en alojamiento"
+        ],
+        [
+          "White Lotus Hotel Saigon",
+          "Ho Chi Minh",
+          "86,00 EUR",
+          "Pendiente en alojamiento"
+        ],
+        [
+          "Red Cabin Inn",
+          "Taipei",
+          "145,00 EUR",
+          "Pendiente en alojamiento"
+        ],
+        [
+          "UNPLAN Shinjuku",
+          "Tokio",
+          "170,00 EUR",
+          "Pagado"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Presupuesto recomendado de transportes en destino: reservar mentalmente 250-300 EUR del restante para transportes locales/terrestres. Lo esperable es acabar mas cerca de 200-250 EUR si se usa bien metro/Grab."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "3. Vuelos comprados"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Fecha",
+        "Trayecto",
+        "Aerolinea / Vuelo",
+        "Hora",
+        "Precio / notas"
+      ],
+      "rows": [
+        [
+          "03-04 julio",
+          "Madrid (MAD) -> Doha (DOH) -> Hanoi (HAN)",
+          "Qatar QR150 + QR976",
+          "MAD 15:45 / DOH 02:45 / HAN 13:55",
+          "460 EUR. Reserva XH5X68. Escala Doha 3h15."
+        ],
+        [
+          "09 julio",
+          "Hanoi (HAN) -> Da Nang (DAD)",
+          "VietJet VJ1505",
+          "14:35 -> 15:55",
+          "63,48 EUR. Reserva W7GVYT."
+        ],
+        [
+          "13 julio",
+          "Hue (HUI) -> Ho Chi Minh (SGN)",
+          "VietJet VJ305",
+          "12:25 -> 13:50",
+          "58,31 EUR. Reserva KVW43Z."
+        ],
+        [
+          "16 julio",
+          "Ho Chi Minh (SGN) -> Taipei (TPE)",
+          "Vietnam Airlines VN570",
+          "16:30 -> 21:05",
+          "92 EUR. Reserva ZAE4X4. Asiento 30A."
+        ],
+        [
+          "20 julio",
+          "Taipei (TPE) -> Tokyo Narita (NRT)",
+          "Scoot TR866",
+          "06:45 -> 11:15",
+          "107,72 EUR. Reserva RBRYJW. Salir del hotel aprox. 03:15."
+        ],
+        [
+          "25-26 julio",
+          "Tokyo Haneda (HND) -> Shanghai (PVG) -> Madrid (MAD)",
+          "China Eastern MU540 + MU709",
+          "HND 20:00 / PVG 00:45 / MAD 08:40",
+          "546 EUR. Reserva PTM8S1. Asientos 45C y 72D."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "4. Hoteles y ubicaciones"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Ciudad",
+        "Hotel",
+        "Direccion",
+        "Fechas / noches",
+        "Comentario"
+      ],
+      "rows": [
+        [
+          "Hanoi",
+          "Classic Street Hotel",
+          "41 Hang Be Street, Hoan Kiem, Hanoi",
+          "04-07 julio / 3 noches",
+          "Old Quarter. Muy centrico para caminar, cafes, street food y fotografia urbana."
+        ],
+        [
+          "Ninh Binh",
+          "Tam Coc Eco Field Nest By ANMS Group",
+          "Khu Du Lich Tam Coc - Bich Dong, Van Lam, Ninh Hai, Hoa Lu",
+          "07-09 julio / 2 noches",
+          "Zona rural/Tam Coc. Ideal para bici, arrozales, Bich Dong, Trang An y Mua Cave."
+        ],
+        [
+          "Hoi An",
+          "The Nam An Villa Hoi An",
+          "19-21-23 Hai Thuong Lan Ong, Hoi An",
+          "09-11 julio / 2 noches",
+          "Muy buena zona intermedia entre casco antiguo, arrozales y An Bang Beach."
+        ],
+        [
+          "Hue",
+          "Hue Sweethouse 2 Homestay",
+          "17 Lane 33 Nguyen Cong Tru, Hue",
+          "11-13 julio / 2 noches",
+          "Sur del Rio Perfume. Zona con ambiente, cafes y restaurantes. Mejor que dormir pegado a la Ciudad Imperial."
+        ],
+        [
+          "Ho Chi Minh",
+          "White Lotus Hotel Saigon",
+          "6A Thi Sach, Ben Nghe Ward, District 1",
+          "13-16 julio / 3 noches",
+          "District 1 elegante, cerca de Japanese Town, Opera House, Nguyen Hue y Cafe Apartments."
+        ],
+        [
+          "Taipei",
+          "Red Cabin Inn",
+          "No. 80, Emei Street, Wanhua District, Taipei",
+          "16-20 julio / 4 noches",
+          "Ximending/Wanhua. Muy practico para transporte, noche y ambiente urbano."
+        ],
+        [
+          "Tokio",
+          "UNPLAN Shinjuku",
+          "Shinjuku-ku Shinjuku 5-3-15, Shinjuku, Tokyo 160-0022",
+          "20-25 julio / 5 noches",
+          "Shinjuku tranquilo. Muy cerca de Shinjuku Gyoen y bien ubicado para Koenji, Nakano, Omoide, Golden Gai y transporte."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "5. Itinerario detallado - Vietnam"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "04 julio - Llegada a Hanoi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Hanoi - Classic Street Hotel, Old Quarter"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transporte / logística: Grab aeropuerto Noi Bai -> Old Quarter. No reservar."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Llegada a Hanoi a las 13:55. Tramites, equipaje y Grab al hotel."
+    },
+    {
+      "type": "listItem",
+      "text": "Paseo suave por Hoan Kiem Lake y Old Quarter."
+    },
+    {
+      "type": "listItem",
+      "text": "Primer contacto con el caos de motos, street food y cafes vietnamitas."
+    },
+    {
+      "type": "listItem",
+      "text": "Probar egg coffee o coconut coffee segun energia."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Beer Street / Ta Hien solo si apetece ambiente."
+    },
+    {
+      "type": "listItem",
+      "text": "Entrar en algun cafe escondido en edificio antiguo del Old Quarter."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Pho, bun cha o banh mi para primera cena."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "05 julio - Hanoi historico + Old Quarter"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Hanoi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Ho Chi Minh Mausoleum."
+    },
+    {
+      "type": "listItem",
+      "text": "One Pillar Pagoda."
+    },
+    {
+      "type": "listItem",
+      "text": "Temple of Literature."
+    },
+    {
+      "type": "listItem",
+      "text": "French Quarter y St. Joseph Cathedral."
+    },
+    {
+      "type": "listItem",
+      "text": "Train Street si encaja horario y acceso."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Streetwear vietnamita: Dirty Coins, Degrey u otras tiendas locales."
+    },
+    {
+      "type": "listItem",
+      "text": "Hoa Lo Prison si interesa historia."
+    },
+    {
+      "type": "listItem",
+      "text": "Bia Hoi en esquina local para observacion urbana."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Buscar local especializado en pho o bun bo nam bo."
+    },
+    {
+      "type": "listItem",
+      "text": "Cafe con terraza o hidden cafe por Old Quarter."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "06 julio - Hanoi creativo, cafes y fotografia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Hanoi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Callejear Old Quarter sin ruta rigida para fotografia urbana."
+    },
+    {
+      "type": "listItem",
+      "text": "Long Bien Bridge al amanecer o al final de la tarde para fotografia urbana, vistas del Rio Rojo, trenes y vida local; caminar solo por las zonas peatonales habilitadas."
+    },
+    {
+      "type": "listItem",
+      "text": "Hidden cafes / apartment cafes en edificios antiguos."
+    },
+    {
+      "type": "listItem",
+      "text": "Tay Ho District por la tarde para ambiente creativo, galerias y cafes modernos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Manzi Art Space."
+    },
+    {
+      "type": "listItem",
+      "text": "The Outpost."
+    },
+    {
+      "type": "listItem",
+      "text": "Vin Gallery."
+    },
+    {
+      "type": "listItem",
+      "text": "Musica en directo si aparece evento interesante cerca de la fecha."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Comida local especializada en un plato."
+    },
+    {
+      "type": "listItem",
+      "text": "Coconut coffee o cafe en edificio colonial decadente."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "07 julio - Hanoi -> Ninh Binh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Ninh Binh - Tam Coc Eco Field Nest"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transporte / logística: Reservar limousine van 1-3 dias antes o desde Espana. Duracion aprox. 2h-2h30."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Llegada desde Hanoi en limousine van. No programar una actividad larga de tres horas este día."
+    },
+    {
+      "type": "listItem",
+      "text": "Check-in en Tam Coc Eco Field Nest y comida tranquila."
+    },
+    {
+      "type": "listItem",
+      "text": "Alquilar una bicicleta —o moto si se prefiere— y recorrer Tam Coc sin prisas."
+    },
+    {
+      "type": "listItem",
+      "text": "Recorrer el pueblo de Tam Coc, los arrozales, las calles secundarias y parar en algún café con vistas."
+    },
+    {
+      "type": "listItem",
+      "text": "Subir a Mua Caves sobre las 17:30-18:00 para evitar el calor y disfrutar de la mejor luz y las vistas al atardecer."
+    },
+    {
+      "type": "paragraph",
+      "text": "Por qué este reparto:"
+    },
+    {
+      "type": "listItem",
+      "text": "Mua Caves requiere subir bastantes escaleras; al final de la tarde hace menos calor, la luz es espectacular y las vistas son mejores."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "08 julio - Ninh Binh completo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Ninh Binh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transporte / logística: Moverse en bici o Grab corto segun calor."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Trang An Scenic Landscape Complex por la mañana."
+    },
+    {
+      "type": "listItem",
+      "text": "Paseo en barca por Trang An de aproximadamente 2,5-3 horas."
+    },
+    {
+      "type": "listItem",
+      "text": "Comer después del paseo y regresar a Tam Coc."
+    },
+    {
+      "type": "listItem",
+      "text": "Tarde libre: bicicleta sin rumbo, algún café y tiempo para relajarse por Tam Coc."
+    },
+    {
+      "type": "paragraph",
+      "text": "Por qué este reparto:"
+    },
+    {
+      "type": "listItem",
+      "text": "Trang An luce más por la mañana: hay menos calor, el agua suele estar más calmada y el recorrido ofrece más cuevas y un entorno más variado que el paseo en barca de Tam Coc."
+    },
+    {
+      "type": "listItem",
+      "text": "Dormir y pasar la tarde en Tam Coc sigue siendo la mejor opción por su ambiente, alojamientos, cafés y restaurantes."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "09 julio - Ninh Binh -> Hanoi -> Da Nang -> Hoi An"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Hoi An - The Nam An Villa Hoi An"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transporte / logística: Reservar Ninh Binh -> Hanoi con margen porque hay vuelo. Da Nang -> Hoi An se hace con Grab, no hace falta reservar."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Limousine Ninh Binh -> Hanoi por la manana."
+    },
+    {
+      "type": "listItem",
+      "text": "Vuelo Hanoi -> Da Nang 14:35-15:55."
+    },
+    {
+      "type": "listItem",
+      "text": "Grab/taxi Da Nang Airport -> Hoi An."
+    },
+    {
+      "type": "listItem",
+      "text": "Noche en Hoi An Ancient Town: farolillos, rio Thu Bon, mercado nocturno y fotografia."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Cafe bonito con patio/terraza en Hoi An."
+    },
+    {
+      "type": "listItem",
+      "text": "Paseo sin prisa por calles amarillas del casco antiguo."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "10 julio - Hoi An completo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Hoi An"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Ruta en bici hacia Cam Chau."
+    },
+    {
+      "type": "listItem",
+      "text": "Tra Que Vegetable Village."
+    },
+    {
+      "type": "listItem",
+      "text": "Caminos rurales, arrozales, huertos y fotografia."
+    },
+    {
+      "type": "listItem",
+      "text": "An Bang Beach por la tarde para descansar."
+    },
+    {
+      "type": "listItem",
+      "text": "Hoi An nocturno para segunda vuelta con menos prisa."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Cam Thanh Coconut Village solo si apetece, sabiendo que puede ser turistico."
+    },
+    {
+      "type": "listItem",
+      "text": "Tiendas, sastrerias o cafes vintage."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Cao Lau."
+    },
+    {
+      "type": "listItem",
+      "text": "Mi Quang."
+    },
+    {
+      "type": "listItem",
+      "text": "Beach cafes en An Bang."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "11 julio - Hoi An -> Hue via Hai Van Pass"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Hue - Hue Sweethouse 2 Homestay"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transporte / logística: Reservar con antelacion. Es uno de los transportes importantes del viaje."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Traslado Hoi An -> Hue en private car/limousine."
+    },
+    {
+      "type": "listItem",
+      "text": "Ruta via Hai Van Pass."
+    },
+    {
+      "type": "listItem",
+      "text": "Paradas posibles en miradores, Lang Co Beach o Marble Mountains si encaja."
+    },
+    {
+      "type": "listItem",
+      "text": "Llegada a Hue y paseo por el Rio Perfume."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Cafes tradicionales en Hue."
+    },
+    {
+      "type": "listItem",
+      "text": "Walking street si hay ambiente."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "12 julio - Hue imperial"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Hue"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Imperial City / Citadel por la manana."
+    },
+    {
+      "type": "listItem",
+      "text": "Khai Dinh Tomb."
+    },
+    {
+      "type": "listItem",
+      "text": "Minh Mang Tomb."
+    },
+    {
+      "type": "listItem",
+      "text": "Thien Mu Pagoda si da tiempo."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Paseo junto al Rio Perfume."
+    },
+    {
+      "type": "listItem",
+      "text": "Cafe tranquilo con ambiente local."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Bun Bo Hue."
+    },
+    {
+      "type": "listItem",
+      "text": "Salt Coffee."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "13 julio - Hue -> Ho Chi Minh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Ho Chi Minh - White Lotus Hotel Saigon"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transporte / logística: Grab aeropuerto SGN -> District 1."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Vuelo Hue -> Ho Chi Minh 12:25-13:50."
+    },
+    {
+      "type": "listItem",
+      "text": "Llegada, traslado al hotel y check-in."
+    },
+    {
+      "type": "listItem",
+      "text": "Nguyen Hue Walking Street."
+    },
+    {
+      "type": "listItem",
+      "text": "The Cafe Apartments."
+    },
+    {
+      "type": "listItem",
+      "text": "Saigon Opera House por fuera."
+    },
+    {
+      "type": "listItem",
+      "text": "Rooftop al atardecer/noche."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Japanese Town / Le Thanh Ton para ambiente nocturno tranquilo."
+    },
+    {
+      "type": "listItem",
+      "text": "Cafe Apartments planta por planta, sin elegir un cafe concreto de antemano."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "14 julio - Saigon historico + cafes + streetwear"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Ho Chi Minh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "War Remnants Museum."
+    },
+    {
+      "type": "listItem",
+      "text": "Notre Dame Cathedral y Central Post Office."
+    },
+    {
+      "type": "listItem",
+      "text": "Book Street."
+    },
+    {
+      "type": "listItem",
+      "text": "Ben Thanh Market."
+    },
+    {
+      "type": "listItem",
+      "text": "Streetwear vietnamita y tiendas guardadas si encajan por zona."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Until Faded."
+    },
+    {
+      "type": "listItem",
+      "text": "TAGE / Tags From The Past."
+    },
+    {
+      "type": "listItem",
+      "text": "Compound Garment."
+    },
+    {
+      "type": "listItem",
+      "text": "District 3 para cafes y fotografia urbana."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Com Tam."
+    },
+    {
+      "type": "listItem",
+      "text": "Banh Mi."
+    },
+    {
+      "type": "listItem",
+      "text": "Cafe escondido en edificio antiguo."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "15 julio - Saigon alternativo / flexible"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Ho Chi Minh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Opcion mas alineada con gustos: District 3 + Chinatown/District 5 + cafes escondidos."
+    },
+    {
+      "type": "listItem",
+      "text": "Thao Dien si interesa ambiente creativo, concept stores y galerias."
+    },
+    {
+      "type": "listItem",
+      "text": "Galerie Quynh o The Factory Contemporary Arts Centre si la exposicion merece la pena."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Cu Chi Tunnels como opcion historica, pero no prioritaria para tu estilo."
+    },
+    {
+      "type": "listItem",
+      "text": "Musica en directo / electronica / concierto pequeno si aparece evento interesante."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Ultima cena vietnamita."
+    },
+    {
+      "type": "listItem",
+      "text": "Cafe o rooftop final."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "16 julio - Ho Chi Minh -> Taipei"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Taipei - Red Cabin Inn, Ximending"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transporte / logística: Aeropuerto Taipei -> hotel. Llegada nocturna, usar transporte/Taxi segun hora y cansancio."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Ultimo cafe o brunch en Ho Chi Minh si da tiempo."
+    },
+    {
+      "type": "listItem",
+      "text": "Vuelo Ho Chi Minh -> Taipei 16:30-21:05."
+    },
+    {
+      "type": "listItem",
+      "text": "Llegada a Taipei, traslado a Ximending y paseo corto."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Bubble tea o cena rapida en Ximending."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "6. Itinerario detallado - Taiwan"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "16 julio - Llegada a Taipei"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Taipei - Red Cabin Inn, Ximending"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Check-in en Ximending/Wanhua."
+    },
+    {
+      "type": "listItem",
+      "text": "Paseo nocturno corto por Ximending."
+    },
+    {
+      "type": "listItem",
+      "text": "Primera cena o snack taiwanes: fried chicken, beef noodle, bubble tea."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "7-Eleven/FamilyMart para probar productos locales: tea egg, milk tea, pudding, onigiri."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "17 julio - Taipei clasico + creativo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Taipei"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Longshan Temple y zona Wanhua."
+    },
+    {
+      "type": "listItem",
+      "text": "Chiang Kai-shek Memorial Hall."
+    },
+    {
+      "type": "listItem",
+      "text": "Taipei 101 / Xinyi."
+    },
+    {
+      "type": "listItem",
+      "text": "Raohe Night Market por la noche."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Elephant Mountain si el clima acompana."
+    },
+    {
+      "type": "listItem",
+      "text": "Huashan 1914 Creative Park si se quiere cambiar hacia una capa mas creativa."
+    },
+    {
+      "type": "listItem",
+      "text": "Songshan Cultural and Creative Park."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Fuhong Beef Noodles."
+    },
+    {
+      "type": "listItem",
+      "text": "Xiao long bao."
+    },
+    {
+      "type": "listItem",
+      "text": "Raohe: black pepper bun, fried chicken, scallion pancake."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "18 julio - Taipei / posible CPBL All-Star"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Taipei"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Dia flexible: Taipei creativo o CPBL All-Star Game si coincide y se decide ir."
+    },
+    {
+      "type": "listItem",
+      "text": "Huashan 1914 Creative Park."
+    },
+    {
+      "type": "listItem",
+      "text": "Songshan Cultural and Creative Park."
+    },
+    {
+      "type": "listItem",
+      "text": "Cafes/librerias independientes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "CPBL All-Star Game en Taipei Dome: opcion 18 o 19 julio. Revisar horario, entradas y disponibilidad."
+    },
+    {
+      "type": "listItem",
+      "text": "Si se va al beisbol, llegar una hora antes y vivir ambiente local."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Beef noodle soup."
+    },
+    {
+      "type": "listItem",
+      "text": "Lu Rou Fan."
+    },
+    {
+      "type": "listItem",
+      "text": "Mango shaved ice."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "19 julio - Jiufen tarde/noche"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Jiufen / Taipei"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transporte / logística: Bus directo 965 o 1062, o bus a Ruifang + tren. Ultimos buses normalmente por la noche; verificar en Google Maps el mismo dia."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Manana libre en Taipei: desayuno, Ximending, Huashan, cafes o descanso."
+    },
+    {
+      "type": "listItem",
+      "text": "Salida hacia Jiufen sobre 13:00-14:00 o llegada a Jiufen 16:30-17:00 si se quiere priorizar atardecer."
+    },
+    {
+      "type": "listItem",
+      "text": "Jiufen Old Street, casas de te, callejones, miradores."
+    },
+    {
+      "type": "listItem",
+      "text": "Quedarse hasta farolillos encendidos y ambiente nocturno."
+    },
+    {
+      "type": "listItem",
+      "text": "Regreso a Taipei en bus directo o bus + tren via Ruifang."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Shifen queda descartado/sacrificable si se quiere un dia mas calmado y mejor enfocado a Jiufen."
+    },
+    {
+      "type": "listItem",
+      "text": "Si CPBL All-Star interesa mas este dia, intercambiar Jiufen con el 18."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Casa de te en Jiufen."
+    },
+    {
+      "type": "listItem",
+      "text": "Snacks en Jiufen Old Street."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "20 julio - Taipei -> Tokio"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Tokio - UNPLAN Shinjuku"
+    },
+    {
+      "type": "paragraph",
+      "text": "Filosofía de Tokio:"
+    },
+    {
+      "type": "listItem",
+      "text": "Capa clásica: volver a Shinjuku, Shibuya y Akihabara, no para repetir una lista turística sino para observar cómo han cambiado y vivir su ambiente con otra mirada."
+    },
+    {
+      "type": "listItem",
+      "text": "Capa alternativa: galerías, Jazz Kissa, callejones, conciertos, arte oscuro, Asakusa Underground, Kikanbo, Harmonica Yokocho y Nonbei Yokocho."
+    },
+    {
+      "type": "paragraph",
+      "text": "Transporte / logística: Taxi/Uber del hotel al aeropuerto de Taipei de madrugada. Narita -> Shinjuku en tren/bus segun convenga."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Vuelo Taipei -> Tokyo Narita 06:45-11:15."
+    },
+    {
+      "type": "listItem",
+      "text": "Salida del hotel aprox. 03:15 por vuelo temprano."
+    },
+    {
+      "type": "listItem",
+      "text": "Llegada a Tokio y traslado a Shinjuku."
+    },
+    {
+      "type": "listItem",
+      "text": "Tarde tranquila: Shinjuku Gyoen, Shinjuku, Omoide/Golden Gai si hay energia."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "No cargar este dia con visitas exigentes."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "7. Itinerario detallado - Tokio"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "20 julio - Llegada a Tokio"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Tokio - UNPLAN Shinjuku"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Llegada a Narita 11:15."
+    },
+    {
+      "type": "listItem",
+      "text": "Traslado a UNPLAN Shinjuku."
+    },
+    {
+      "type": "listItem",
+      "text": "Paseo por Shinjuku Gyoen o Shinjuku-Sanchome."
+    },
+    {
+      "type": "listItem",
+      "text": "Paseo nocturno por Shinjuku sin rumbo fijo, aprovechando que es el barrio del hotel."
+    },
+    {
+      "type": "listItem",
+      "text": "Omoide Yokocho."
+    },
+    {
+      "type": "listItem",
+      "text": "Golden Gai si todavía hay ganas de ambiente."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Asakusa Underground Shopping Street podria encajar otro dia, no este si hay cansancio."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Cena facil cerca de Shinjuku."
+    },
+    {
+      "type": "listItem",
+      "text": "Kikanbo puede encajar si se quiere ramen potente, pero mejor no forzarlo el primer dia."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "21 julio - Tokio creativo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Daikanyama / Nakameguro / Ebisu / Shibuya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Mañana dedicada a galerías, eligiendo las exposiciones más interesantes que estén abiertas."
+    },
+    {
+      "type": "listItem",
+      "text": "Daikanyama T-Site / Tsutaya Books."
+    },
+    {
+      "type": "listItem",
+      "text": "ONIBUS Coffee o cafe de especialidad."
+    },
+    {
+      "type": "listItem",
+      "text": "Nakameguro: canal, tiendas, cafes y callejear."
+    },
+    {
+      "type": "listItem",
+      "text": "Tarde en Shibuya: recorrer calles secundarias, entrar en tiendas y observar el ambiente sin centrar la visita en el cruce."
+    },
+    {
+      "type": "listItem",
+      "text": "Ebisu por la tarde/noche."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Galerias segun exposicion si alguna cae cerca."
+    },
+    {
+      "type": "listItem",
+      "text": "Nonbei Yokocho si se acaba por Shibuya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Cafe especialidad."
+    },
+    {
+      "type": "listItem",
+      "text": "Izakaya pequena o cena en Ebisu/Shibuya."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "22 julio - Akihabara + streetwear + galerias"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Akihabara / Harajuku / Urahara / Cat Street / Shibuya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Mañana en Akihabara con un enfoque distinto: fotografía urbana, cultura local y observar cómo ha cambiado el barrio."
+    },
+    {
+      "type": "listItem",
+      "text": "Buscar tiendas retro y de segunda mano, recreativos y electrónica curiosa; no limitar la visita al anime."
+    },
+    {
+      "type": "listItem",
+      "text": "Después de Akihabara, enlazar con alguna galería según la exposición y la logística del día."
+    },
+    {
+      "type": "listItem",
+      "text": "Urahara y Cat Street."
+    },
+    {
+      "type": "listItem",
+      "text": "Tiendas: Kapital, Beams, United Arrows, Journal Standard, Neighborhood, WTAPS, Human Made."
+    },
+    {
+      "type": "listItem",
+      "text": "Galerias de Shibuya segun exposicion: NANZUKA, Gallery COMMON, Old House Gallery."
+    },
+    {
+      "type": "listItem",
+      "text": "Omotesando al atardecer/noche por arquitectura."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Tokyo Node, Mori Art Museum o Roppongi Museum si ese dia la exposicion es fuerte."
+    },
+    {
+      "type": "listItem",
+      "text": "Nonbei Yokocho para noche en Shibuya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Kikanbo si cuadra por zona/horario."
+    },
+    {
+      "type": "listItem",
+      "text": "Cafes de Shibuya/Harajuku."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "23 julio - Koenji + Nakano Broadway + Tokio alternativo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Koenji / Nakano / Kiyosumi-Shirakawa / Kuramae"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Koenji: tiendas vintage, cultura punk, bares pequeños y fotografía callejera."
+    },
+    {
+      "type": "listItem",
+      "text": "Nakano Broadway: coleccionismo raro, tiendas imposibles y cultura alternativa japonesa."
+    },
+    {
+      "type": "listItem",
+      "text": "Kiyosumi-Shirakawa: cafes de especialidad y fotografia urbana."
+    },
+    {
+      "type": "listItem",
+      "text": "Kuramae: talleres, diseno, tiendas independientes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Asakusa Underground Shopping Street: pasillos retro, tiendas antiguas, atmosfera decadente. Podria encajar antes o despues de Kuramae/Asakusa."
+    },
+    {
+      "type": "listItem",
+      "text": "Jazz Kissa si aparece uno bueno cerca de la zona."
+    },
+    {
+      "type": "listItem",
+      "text": "Concierto pequeno si hay programacion interesante."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Ramen/izakaya de barrio en Nakano o Koenji."
+    },
+    {
+      "type": "listItem",
+      "text": "Snacks raros en Nakano Broadway."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "24 julio - Kamakura + Koenji"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Kamakura / Koenji"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Excursion a Kamakura desde Shinjuku."
+    },
+    {
+      "type": "listItem",
+      "text": "Hase-dera."
+    },
+    {
+      "type": "listItem",
+      "text": "Kotoku-in / Gran Buda."
+    },
+    {
+      "type": "listItem",
+      "text": "Enoden y Kamakurakokomae."
+    },
+    {
+      "type": "listItem",
+      "text": "Shichirigahama o costa de Kamakura; posible bano si apetece."
+    },
+    {
+      "type": "listItem",
+      "text": "Regreso a Tokio y Koenji por la noche."
+    },
+    {
+      "type": "listItem",
+      "text": "Cena en Koenji o Shinjuku según el cansancio y la hora de regreso."
+    },
+    {
+      "type": "paragraph",
+      "text": "Opciones / capa alternativa:"
+    },
+    {
+      "type": "listItem",
+      "text": "Koenji: tiendas vintage, punk, bares pequenos, fotografia callejera."
+    },
+    {
+      "type": "listItem",
+      "text": "Si se vuelve cansado, Koenji puede moverse a otro hueco."
+    },
+    {
+      "type": "paragraph",
+      "text": "Comida / cafes sugeridos:"
+    },
+    {
+      "type": "listItem",
+      "text": "Comida local en Kamakura."
+    },
+    {
+      "type": "listItem",
+      "text": "Cena/bar en Koenji."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "25 julio - Ultimo dia Tokio -> Madrid"
+    },
+    {
+      "type": "paragraph",
+      "text": "Base: Tokio / Haneda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Transporte / logística: Vuelo Haneda -> Shanghai -> Madrid. Salir hacia aeropuerto aprox. 16:30-17:00 segun estado de check-in/equipaje."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan principal:"
+    },
+    {
+      "type": "listItem",
+      "text": "Día completamente libre hasta la hora de salir hacia Haneda: sin ruta cerrada y sin convertir el final del viaje en una carrera."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ideas para decidir sobre la marcha:"
+    },
+    {
+      "type": "listItem",
+      "text": "Volver a una tienda increíble descubierta durante el viaje, repetir Shibuya o pasear otra vez por Shinjuku."
+    },
+    {
+      "type": "listItem",
+      "text": "Repetir un Jazz Kissa, visitar una exposición nueva o hacer compras pendientes."
+    },
+    {
+      "type": "listItem",
+      "text": "Ginza: Itoya, Muji Flagship y Uniqlo Flagship si interesan compras finales."
+    },
+    {
+      "type": "listItem",
+      "text": "Si queda pendiente algo cerca de Shinjuku, hacerlo antes de ir a Haneda."
+    },
+    {
+      "type": "listItem",
+      "text": "Último café o comida japonesa."
+    },
+    {
+      "type": "listItem",
+      "text": "No cargar demasiado por equipaje y vuelo largo."
+    },
+    {
+      "type": "listItem",
+      "text": "Salida hacia Haneda con margen para el vuelo de las 20:00."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "8. Transportes pendientes o a reservar"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Fecha",
+        "Trayecto",
+        "Opcion recomendada",
+        "Reservar",
+        "Notas"
+      ],
+      "rows": [
+        [
+          "04 julio",
+          "Aeropuerto Hanoi -> hotel",
+          "Grab",
+          "No",
+          "Se pide al aterrizar con eSIM/datos."
+        ],
+        [
+          "07 julio",
+          "Hanoi -> Ninh Binh",
+          "Limousine van",
+          "Si",
+          "Reservar en 12Go u operador local. Hotel pickup/drop-off si posible."
+        ],
+        [
+          "09 julio",
+          "Ninh Binh -> Hanoi",
+          "Limousine van",
+          "Si",
+          "Importante por vuelo HAN-DAD. Salir con margen."
+        ],
+        [
+          "09 julio",
+          "Da Nang Airport -> Hoi An",
+          "Grab/taxi",
+          "No",
+          "Trayecto habitual de 40-50 min."
+        ],
+        [
+          "11 julio",
+          "Hoi An -> Hue",
+          "Private car/limousine via Hai Van Pass",
+          "Si",
+          "Recomendable reservar. Trayecto bonito, 2h30-3h."
+        ],
+        [
+          "13 julio",
+          "Hue hotel -> aeropuerto",
+          "Grab",
+          "No",
+          "20-30 min aprox."
+        ],
+        [
+          "16 julio",
+          "Ho Chi Minh hotel -> aeropuerto",
+          "Grab",
+          "No",
+          "Salir con margen por trafico."
+        ],
+        [
+          "20 julio",
+          "Taipei hotel -> aeropuerto",
+          "Taxi/Uber",
+          "Si/coordinar",
+          "Vuelo 06:45. Salir aprox. 03:15."
+        ],
+        [
+          "20 julio",
+          "Narita -> Shinjuku",
+          "NEX / bus / tren",
+          "No",
+          "Elegir segun horario real al aterrizar."
+        ],
+        [
+          "24 julio",
+          "Tokio -> Kamakura -> Tokio",
+          "JR/Enoden",
+          "No",
+          "Excursion sencilla desde Shinjuku."
+        ],
+        [
+          "25 julio",
+          "Shinjuku -> Haneda",
+          "Metro/JR + Keikyu o taxi",
+          "No",
+          "Salir con margen para vuelo 20:00."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "9. Comidas, bebidas y productos a probar"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Vietnam"
+    },
+    {
+      "type": "listItem",
+      "text": "Pho Bo"
+    },
+    {
+      "type": "listItem",
+      "text": "Bun Cha"
+    },
+    {
+      "type": "listItem",
+      "text": "Bun Bo Nam Bo"
+    },
+    {
+      "type": "listItem",
+      "text": "Banh Mi"
+    },
+    {
+      "type": "listItem",
+      "text": "Banh Xeo"
+    },
+    {
+      "type": "listItem",
+      "text": "Cao Lau en Hoi An"
+    },
+    {
+      "type": "listItem",
+      "text": "Mi Quang"
+    },
+    {
+      "type": "listItem",
+      "text": "Bun Bo Hue"
+    },
+    {
+      "type": "listItem",
+      "text": "Com Tam"
+    },
+    {
+      "type": "listItem",
+      "text": "Bo La Lot"
+    },
+    {
+      "type": "listItem",
+      "text": "Nem Lui"
+    },
+    {
+      "type": "listItem",
+      "text": "Che"
+    },
+    {
+      "type": "listItem",
+      "text": "Kem Bo / helado de aguacate"
+    },
+    {
+      "type": "listItem",
+      "text": "Egg Coffee"
+    },
+    {
+      "type": "listItem",
+      "text": "Coconut Coffee"
+    },
+    {
+      "type": "listItem",
+      "text": "Salt Coffee en Hue"
+    },
+    {
+      "type": "listItem",
+      "text": "Bia Hoi"
+    },
+    {
+      "type": "listItem",
+      "text": "Nuoc Mia / zumo de cana"
+    },
+    {
+      "type": "listItem",
+      "text": "Tra Da"
+    },
+    {
+      "type": "listItem",
+      "text": "Instant noodles Hao Hao/Omachi/Kokomi"
+    },
+    {
+      "type": "listItem",
+      "text": "Sting roja"
+    },
+    {
+      "type": "listItem",
+      "text": "helado/snacks de durian"
+    },
+    {
+      "type": "listItem",
+      "text": "snacks de marisco/algas"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Taiwan"
+    },
+    {
+      "type": "listItem",
+      "text": "Beef Noodle Soup"
+    },
+    {
+      "type": "listItem",
+      "text": "Xiao Long Bao"
+    },
+    {
+      "type": "listItem",
+      "text": "Lu Rou Fan"
+    },
+    {
+      "type": "listItem",
+      "text": "Oyster Omelette"
+    },
+    {
+      "type": "listItem",
+      "text": "Gua Bao"
+    },
+    {
+      "type": "listItem",
+      "text": "Stinky Tofu"
+    },
+    {
+      "type": "listItem",
+      "text": "Turkey Rice"
+    },
+    {
+      "type": "listItem",
+      "text": "Dan Bing"
+    },
+    {
+      "type": "listItem",
+      "text": "Mango Shaved Ice"
+    },
+    {
+      "type": "listItem",
+      "text": "Taro Balls"
+    },
+    {
+      "type": "listItem",
+      "text": "Bubble Tea"
+    },
+    {
+      "type": "listItem",
+      "text": "Winter Melon Tea"
+    },
+    {
+      "type": "listItem",
+      "text": "Milk Tea"
+    },
+    {
+      "type": "listItem",
+      "text": "Tea Eggs de 7-Eleven"
+    },
+    {
+      "type": "listItem",
+      "text": "Man Han Da Can instant noodles"
+    },
+    {
+      "type": "listItem",
+      "text": "onigiri"
+    },
+    {
+      "type": "listItem",
+      "text": "boniato asado"
+    },
+    {
+      "type": "listItem",
+      "text": "helado de taro/sesamo negro"
+    },
+    {
+      "type": "listItem",
+      "text": "snacks de sepia"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Japon"
+    },
+    {
+      "type": "listItem",
+      "text": "Kikanbo spicy ramen"
+    },
+    {
+      "type": "listItem",
+      "text": "Tsukemen"
+    },
+    {
+      "type": "listItem",
+      "text": "Curry japones"
+    },
+    {
+      "type": "listItem",
+      "text": "Katsudon"
+    },
+    {
+      "type": "listItem",
+      "text": "Gyukatsu"
+    },
+    {
+      "type": "listItem",
+      "text": "Kakigori"
+    },
+    {
+      "type": "listItem",
+      "text": "Taiyaki"
+    },
+    {
+      "type": "listItem",
+      "text": "Warabi Mochi"
+    },
+    {
+      "type": "listItem",
+      "text": "Famichiki"
+    },
+    {
+      "type": "listItem",
+      "text": "Fruit Sando"
+    },
+    {
+      "type": "listItem",
+      "text": "Pocari Sweat"
+    },
+    {
+      "type": "listItem",
+      "text": "Calpis"
+    },
+    {
+      "type": "listItem",
+      "text": "Izakaya pequena"
+    },
+    {
+      "type": "listItem",
+      "text": "Jazz Kissa + cafe filtrado"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "10. Sitios guardados por categoria"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tokio - Galerias / arte"
+    },
+    {
+      "type": "listItem",
+      "text": "Vanilla Gallery"
+    },
+    {
+      "type": "listItem",
+      "text": "NANZUKA"
+    },
+    {
+      "type": "listItem",
+      "text": "Calm and Punk Gallery"
+    },
+    {
+      "type": "listItem",
+      "text": "Kaikai Kiki Gallery"
+    },
+    {
+      "type": "listItem",
+      "text": "Gallery COMMON"
+    },
+    {
+      "type": "listItem",
+      "text": "TERRADA ART COMPLEX"
+    },
+    {
+      "type": "listItem",
+      "text": "Old House Gallery"
+    },
+    {
+      "type": "listItem",
+      "text": "Tokyo Node"
+    },
+    {
+      "type": "listItem",
+      "text": "Mori Art Museum"
+    },
+    {
+      "type": "listItem",
+      "text": "Roppongi Museum"
+    },
+    {
+      "type": "listItem",
+      "text": "ANOMALY"
+    },
+    {
+      "type": "listItem",
+      "text": "SCAI The Bathhouse"
+    },
+    {
+      "type": "listItem",
+      "text": "Asakusa Underground Shopping Street (estetica retro/subterranea, no galeria)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tokio - Barrios / cultura alternativa"
+    },
+    {
+      "type": "listItem",
+      "text": "Koenji"
+    },
+    {
+      "type": "listItem",
+      "text": "Nakano Broadway"
+    },
+    {
+      "type": "listItem",
+      "text": "Kamakura"
+    },
+    {
+      "type": "listItem",
+      "text": "Kamakura coast / Shichirigahama"
+    },
+    {
+      "type": "listItem",
+      "text": "Kamakurakokomae"
+    },
+    {
+      "type": "listItem",
+      "text": "Shinjuku Gyoen"
+    },
+    {
+      "type": "listItem",
+      "text": "Kabukicho para observar ambiente"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tokio - Noche / izakayas"
+    },
+    {
+      "type": "listItem",
+      "text": "Omoide Yokocho a las 23:00"
+    },
+    {
+      "type": "listItem",
+      "text": "Nonbei Yokocho"
+    },
+    {
+      "type": "listItem",
+      "text": "Hobo Shinjuku Norengai"
+    },
+    {
+      "type": "listItem",
+      "text": "Harmonica Yokocho"
+    },
+    {
+      "type": "listItem",
+      "text": "Golden Gai"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tokio - Experiencias pendientes"
+    },
+    {
+      "type": "listItem",
+      "text": "Jazz Kissa"
+    },
+    {
+      "type": "listItem",
+      "text": "Concierto pequeno / underground"
+    },
+    {
+      "type": "listItem",
+      "text": "Entrenamiento matutino de sumo / Asa-geiko"
+    },
+    {
+      "type": "listItem",
+      "text": "Jungyo si coincide"
+    },
+    {
+      "type": "listItem",
+      "text": "Revisar exposiciones julio 2026"
+    },
+    {
+      "type": "listItem",
+      "text": "Rastrear posible obra/exposiciones de Suguru Tanaka y Hajime Sorayama"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ho Chi Minh - Streetwear guardado"
+    },
+    {
+      "type": "listItem",
+      "text": "Until Faded"
+    },
+    {
+      "type": "listItem",
+      "text": "TAGE / Tags From The Past"
+    },
+    {
+      "type": "listItem",
+      "text": "Compound Garment"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Taipei - Sitios guardados"
+    },
+    {
+      "type": "listItem",
+      "text": "Jiufen"
+    },
+    {
+      "type": "listItem",
+      "text": "Huashan 1914 Creative Park"
+    },
+    {
+      "type": "listItem",
+      "text": "Songshan Cultural and Creative Park"
+    },
+    {
+      "type": "listItem",
+      "text": "Treasure Hill Artist Village"
+    },
+    {
+      "type": "listItem",
+      "text": "Nanjichang Apartments"
+    },
+    {
+      "type": "listItem",
+      "text": "Ximending de noche"
+    },
+    {
+      "type": "listItem",
+      "text": "Taipei Cinema Park / calles traseras de Ximending"
+    },
+    {
+      "type": "listItem",
+      "text": "CPBL All-Star Game 18/19 julio en Taipei Dome (pendiente)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Taipei - Restaurante guardado"
+    },
+    {
+      "type": "listItem",
+      "text": "Fuhong Beef Noodles"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tokio - Restaurante guardado"
+    },
+    {
+      "type": "listItem",
+      "text": "Kikanbo"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "11. Pendientes antes y durante el viaje"
+    },
+    {
+      "type": "listItem",
+      "text": "Reservar Hanoi -> Ninh Binh y Ninh Binh -> Hanoi en limousine van."
+    },
+    {
+      "type": "listItem",
+      "text": "Reservar Hoi An -> Hue con Hai Van Pass si se quiere ir comodo y fotografico."
+    },
+    {
+      "type": "listItem",
+      "text": "Revisar entradas CPBL All-Star Game 18/19 julio y decidir si intercambiar con Jiufen."
+    },
+    {
+      "type": "listItem",
+      "text": "Revisar exposiciones actuales de Vanilla, NANZUKA, Gallery COMMON, Mori, Tokyo Node, Roppongi Museum, Terrada, Calm and Punk, etc."
+    },
+    {
+      "type": "listItem",
+      "text": "Buscar Jazz Kissa concretos abiertos y adecuados al estilo buscado."
+    },
+    {
+      "type": "listItem",
+      "text": "Buscar conciertos pequenos/underground en Tokio entre 20 y 25 julio."
+    },
+    {
+      "type": "listItem",
+      "text": "Buscar posibles entrenamientos de sumo abiertos o eventos Jungyo."
+    },
+    {
+      "type": "listItem",
+      "text": "Revisar cafes y restaurantes concretos por ciudad unos dias antes, priorizando sitios locales con alma sobre rankings turisticos."
+    },
+    {
+      "type": "listItem",
+      "text": "Comprobar eSIM regional Asia para Vietnam + Taiwan + Japon, idealmente 20-30 GB."
+    },
+    {
+      "type": "listItem",
+      "text": "Guardar copias de pasaporte, vuelos, hoteles y seguro en nube y movil."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "12. Datos estructurados utiles para Codex"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proyecto web sugerido: \"Asia 2026 Travel Hub\" Modulos recomendados: 1. Dashboard: proximos vuelos, hotel actual, presupuesto restante. 2. Itinerario por dia: pais, ciudad, hotel, plan principal, opciones alternativas, comidas, transporte. 3. Mapa/lista de sitios guardados: galerias, restaurantes, streetwear, cafes, nightlife, experiencias. 4. Presupuesto: total maximo 3000 EUR, total comprometido 1941.59 EUR, restante 1058.41 EUR. 5. Gastos: formulario rapido con fecha, pais, ciudad, categoria, descripcion, importe. 6. Transportes: pendientes de reservar y trayectos ya comprados. 7. Pendientes: eventos, exposiciones, CPBL, Jazz Kissa, conciertos, sumo. Categorias de gasto: vuelos, hoteles, comida, cafes, transporte local, transporte largo, actividades, compras, extras, lavanderia, otros. Filosofia de recomendaciones: sitios con personalidad, no turismo generico; siempre optimizar por zonas y caminabilidad."
+    }
+  ]
+}
